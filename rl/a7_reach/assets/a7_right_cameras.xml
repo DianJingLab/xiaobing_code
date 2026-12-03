@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="a7_right_with_head_and_wrist_cameras">
+  <compiler discardvisual="false" autolimits="true" angle="radian" eulerseq="XYZ" />
+  <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81" />
+  <default>
+    <default class="base_base_a7_torso_visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="base_base_a7_torso_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" />
+    </default>
+    <default class="arm_left_arm_a7_visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="arm_left_arm_a7_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" />
+    </default>
+    <default class="arm_right_arm_a7_visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="arm_right_arm_a7_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" />
+    </default>
+    <default class="hand_left_hand_linkerhand_o6_visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="hand_left_hand_linkerhand_o6_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" />
+    </default>
+    <default class="hand_left_hand_linkerhand_o6_joint">
+      <joint armature="3.4707e-08" damping="4.0" frictionloss="0.5" />
+    </default>
+    <default class="hand_right_hand_linkerhand_o6_visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="1" />
+    </default>
+    <default class="hand_right_hand_linkerhand_o6_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="3" />
+    </default>
+    <default class="hand_right_hand_linkerhand_o6_joint">
+      <joint armature="3.4707e-08" damping="4.0" frictionloss="0.5" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="base_torso_base_link" file="meshes/a77597904393e3e0.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_01" file="meshes/2435aa021d0b776b.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_02" file="meshes/1a1bf2ddf48e02dc.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_03" file="meshes/a48afdbd0e84d8d8.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_04" file="meshes/43146c01aa731d6a.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_05" file="meshes/3122e80e9864c731.stl" />
+    <mesh name="base_base_collision_a7_torso_upper_body_06" file="meshes/10f3038ffe290b5d.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_02" file="meshes/d448e25169dd1f84.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_03" file="meshes/f32a3d36ff60a55d.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_04" file="meshes/2035da3ef175dbc1.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_05" file="meshes/927a7fde8fed7672.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_06" file="meshes/b086bc8027a7a49a.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_07" file="meshes/6b1dc9c1f3bb7ce5.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_08" file="meshes/02fdb1d3fd2f8f34.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_09" file="meshes/ffd2df0dc40abdfc.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_10" file="meshes/4e934e1c4fc7577b.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_11" file="meshes/b508495458467902.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_12" file="meshes/4f5da6b1ff22d5fa.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_13" file="meshes/07bcebbf240d6be6.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_14" file="meshes/f34bf67d592da294.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_15" file="meshes/e3dc4605d92ef380.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_16" file="meshes/c4bb88e01b713fb0.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_17" file="meshes/b4cb97574dcfa69d.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_18" file="meshes/ed67c4578efd3b71.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_19" file="meshes/975af40432291e5b.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_20" file="meshes/d2a27d427fd3c383.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_21" file="meshes/1b00554456707b9d.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_22" file="meshes/301cb079eb845922.stl" />
+    <mesh name="base_base_collision_a7_torso_column_support_23" file="meshes/6838dab40394182f.stl" />
+    <mesh name="base_base_collision_a7_torso_head_housing_01" file="meshes/fe3efad7e387165b.stl" />
+    <mesh name="base_base_collision_a7_torso_head_housing_02" file="meshes/2875bd29bf77d463.stl" />
+    <mesh name="base_base_collision_a7_torso_head_housing_03" file="meshes/549402ce9da45d14.stl" />
+    <mesh name="base_base_collision_a7_torso_head_housing_04" file="meshes/87c95d75b7600e3a.stl" />
+    <mesh name="base_base_collision_a7_torso_base_plate" file="meshes/8861f9a464b6cc3b.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_01" file="meshes/992c1844a9b00266.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_02" file="meshes/684a8c6421b0c3cf.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_03" file="meshes/7498346e87d0f43b.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_04" file="meshes/4393471267e2a679.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_05" file="meshes/6d2587430e70e7e3.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_06" file="meshes/23b1ca17a26d8ae4.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_left_07" file="meshes/0cad3252821ff849.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_01" file="meshes/7511b7fcab171b0a.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_02" file="meshes/9e44813088e0bb24.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_03" file="meshes/585c8d72a2f9d675.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_04" file="meshes/2ea4f131dfeed4db.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_05" file="meshes/9f2cc8ff938f43c2.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_06" file="meshes/22c5927d5eef80eb.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_left_07" file="meshes/e592f81fd26de573.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_01" file="meshes/ea9d4b6fd7dd6af6.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_02" file="meshes/fb6d6bccd241b7cf.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_03" file="meshes/ba9b219b76bef6ba.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_04" file="meshes/df8dbc07522baa40.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_05" file="meshes/cb45e46575f82a43.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_06" file="meshes/6ad05b8eecf4b42d.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_rear_right_07" file="meshes/00b75f71174b30fc.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_01" file="meshes/fe9ab48df478fa1e.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_02" file="meshes/48d27a8dbe935274.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_03" file="meshes/9e35aa6d1803436c.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_04" file="meshes/88ee9897c0f28a32.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_05" file="meshes/04f1e635c0b63a80.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_06" file="meshes/5841999389b02811.stl" />
+    <mesh name="base_base_collision_a7_torso_caster_front_right_07" file="meshes/f7b04522ba01794c.stl" />
+    <mesh name="arm_left_L1" file="meshes/19806b364360e293.stl" />
+    <mesh name="arm_left_L2" file="meshes/0cb642272350bcd7.stl" />
+    <mesh name="arm_left_L3" file="meshes/12bbfd8dd8cc14ee.stl" />
+    <mesh name="arm_left_L4" file="meshes/9ebcf30fd6caad3a.stl" />
+    <mesh name="arm_left_L5" file="meshes/f34d95d9f26900c5.stl" />
+    <mesh name="arm_left_L6" file="meshes/e0bbf1f51546fcfb.stl" />
+    <mesh name="arm_left_L7" file="meshes/7f329c5dde11ff79.stl" />
+    <mesh name="arm_right_R1" file="meshes/fa5f22c73739bf40.stl" />
+    <mesh name="arm_right_R2" file="meshes/0e5444f1a4d66274.stl" />
+    <mesh name="arm_right_R3" file="meshes/aff7662327d237a1.stl" />
+    <mesh name="arm_right_R4" file="meshes/b6047110483bf763.stl" />
+    <mesh name="arm_right_R5" file="meshes/cfe573473d6bc441.stl" />
+    <mesh name="arm_right_R6" file="meshes/9a216157c37401ca.stl" />
+    <mesh name="arm_right_R7" file="meshes/cd28c14525fbd58f.stl" />
+    <mesh name="hand_left_hand_base_vis" file="meshes/72f52c0470a58c1e.obj" />
+    <mesh name="hand_left_hand_base_col" file="meshes/88f95d9bc1aa9690.obj" />
+    <mesh name="hand_left_thumb_metacarpals_base2_vis" file="meshes/14062a77bacdd329.obj" />
+    <mesh name="hand_left_thumb_metacarpals_base2_col" file="meshes/3ad2077d62c4216b.obj" />
+    <mesh name="hand_left_thumb_metacarpals_vis" file="meshes/bbe206201658ab99.obj" />
+    <mesh name="hand_left_thumb_metacarpals_col" file="meshes/e3310195ac506d3f.obj" />
+    <mesh name="hand_left_thumb_distal_vis" file="meshes/ad7da43b412797e9.obj" />
+    <mesh name="hand_left_thumb_distal_col" file="meshes/d7cdebf41a107446.obj" />
+    <mesh name="hand_left_index_proximal_vis" file="meshes/7c6dd2212ff6962e.obj" />
+    <mesh name="hand_left_index_proximal_col" file="meshes/a36d25be2513ba81.obj" />
+    <mesh name="hand_left_index_distal_vis" file="meshes/233b103232c99e6f.obj" />
+    <mesh name="hand_left_index_distal_col" file="meshes/350dd8a432b04296.obj" />
+    <mesh name="hand_left_middle_proximal_vis" file="meshes/7c6dd2212ff6962e.obj" />
+    <mesh name="hand_left_middle_proximal_col" file="meshes/ed07c40c7fb1af17.obj" />
+    <mesh name="hand_left_middle_distal_vis" file="meshes/233b103232c99e6f.obj" />
+    <mesh name="hand_left_middle_distal_col" file="meshes/514d9fa4124ffe71.obj" />
+    <mesh name="hand_left_ring_proximal_vis" file="meshes/7c6dd2212ff6962e.obj" />
+    <mesh name="hand_left_ring_proximal_col" file="meshes/fa096fc099cd6835.obj" />
+    <mesh name="hand_left_ring_distal_vis" file="meshes/233b103232c99e6f.obj" />
+    <mesh name="hand_left_ring_distal_col" file="meshes/e93ec73f4d9a9b29.obj" />
+    <mesh name="hand_left_pinky_proximal_vis" file="meshes/7c6dd2212ff6962e.obj" />
+    <mesh name="hand_left_pinky_proximal_col" file="meshes/9ea4869809981c6c.obj" />
+    <mesh name="hand_left_pinky_distal_vis" file="meshes/233b103232c99e6f.obj" />
+    <mesh name="hand_left_pinky_distal_col" file="meshes/74e68c052cbd35b2.obj" />
+    <mesh name="hand_right_hand_base_vis" file="meshes/27f37185f08d9a81.obj" />
+    <mesh name="hand_right_hand_base_col" file="meshes/8fa12e4df9812fac.obj" />
+    <mesh name="hand_right_thumb_metacarpals_base2_vis" file="meshes/2ea68b3dc86cb2f5.obj" />
+    <mesh name="hand_right_thumb_metacarpals_base2_col" file="meshes/a1bf0bca4e3f346d.obj" />
+    <mesh name="hand_right_thumb_metacarpals_vis" file="meshes/61d720c33730ab19.obj" />
+    <mesh name="hand_right_thumb_metacarpals_col" file="meshes/4599b0641fafd2e6.obj" />
+    <mesh name="hand_right_thumb_distal_vis" file="meshes/5a89ae3a0d2dd630.obj" />
+    <mesh name="hand_right_thumb_distal_col" file="meshes/ab4596610317477b.obj" />
+    <mesh name="hand_right_index_proximal_vis" file="meshes/e0f7f38845941be3.obj" />
+    <mesh name="hand_right_index_proximal_col" file="meshes/04ca7beb9f362959.obj" />
+    <mesh name="hand_right_index_distal_vis" file="meshes/215e0923900707a7.obj" />
+    <mesh name="hand_right_index_distal_col" file="meshes/e9adc67731936b5b.obj" />
+    <mesh name="hand_right_middle_proximal_vis" file="meshes/e0f7f38845941be3.obj" />
+    <mesh name="hand_right_middle_proximal_col" file="meshes/276390b3f0e8884a.obj" />
+    <mesh name="hand_right_middle_distal_vis" file="meshes/215e0923900707a7.obj" />
+    <mesh name="hand_right_middle_distal_col" file="meshes/d2236460a23133e1.obj" />
+    <mesh name="hand_right_ring_proximal_vis" file="meshes/e0f7f38845941be3.obj" />
+    <mesh name="hand_right_ring_proximal_col" file="meshes/2830cad9c173b508.obj" />
+    <mesh name="hand_right_ring_distal_vis" file="meshes/215e0923900707a7.obj" />
+    <mesh name="hand_right_ring_distal_col" file="meshes/d9509c5e4b2b6b72.obj" />
+    <mesh name="hand_right_pinky_proximal_vis" file="meshes/e0f7f38845941be3.obj" />
+    <mesh name="hand_right_pinky_proximal_col" file="meshes/03dca4ef5618d2fa.obj" />
+    <mesh name="hand_right_pinky_distal_vis" file="meshes/215e0923900707a7.obj" />
+    <mesh name="hand_right_pinky_distal_col" file="meshes/9e7bddf879ff6968.obj" />
+  </asset>
+  <worldbody>
+    <body name="base_torso_root" pos="0 0 0">
+      <inertial pos="0 0 0" mass="1e-6" diaginertia="1e-9 1e-9 1e-9" />
+      <body name="base_base_link" pos="0 0 1.2">
+        <inertial pos="0.0080125 0.00020032 -0.58441" mass="10.594" fullinertia="0.49361 0.48657 0.19284 -1.5105E-06 0.0010058 1.6802E-05" />
+        <geom class="base_base_a7_torso_visual" mesh="base_torso_base_link" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_01" mesh="base_base_collision_a7_torso_upper_body_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_02" mesh="base_base_collision_a7_torso_upper_body_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_03" mesh="base_base_collision_a7_torso_upper_body_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_04" mesh="base_base_collision_a7_torso_upper_body_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_05" mesh="base_base_collision_a7_torso_upper_body_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_06" mesh="base_base_collision_a7_torso_upper_body_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_07" type="box" pos="0.0205880904104561 0.121702436357737 -0.193239189684391" quat="1 0 0 0" size="0.0251187033 0.00256985053 0.00592609495" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_upper_body_08" type="box" pos="0.00681375141721219 -0.0993096455931664 0.0672741234302521" quat="1 0 0 0" size="0.00840044592 0.00150374323 0.00236563385" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_01" type="box" pos="0 0 -0.586999976076186" quat="1 0 0 0" size="0.0450000018 0.0299999993 0.556999958" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_02" mesh="base_base_collision_a7_torso_column_support_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_03" mesh="base_base_collision_a7_torso_column_support_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_04" mesh="base_base_collision_a7_torso_column_support_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_05" mesh="base_base_collision_a7_torso_column_support_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_06" mesh="base_base_collision_a7_torso_column_support_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_07" mesh="base_base_collision_a7_torso_column_support_07" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_08" mesh="base_base_collision_a7_torso_column_support_08" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_09" mesh="base_base_collision_a7_torso_column_support_09" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_10" mesh="base_base_collision_a7_torso_column_support_10" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_11" mesh="base_base_collision_a7_torso_column_support_11" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_12" mesh="base_base_collision_a7_torso_column_support_12" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_13" mesh="base_base_collision_a7_torso_column_support_13" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_14" mesh="base_base_collision_a7_torso_column_support_14" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_15" mesh="base_base_collision_a7_torso_column_support_15" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_16" mesh="base_base_collision_a7_torso_column_support_16" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_17" mesh="base_base_collision_a7_torso_column_support_17" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_18" mesh="base_base_collision_a7_torso_column_support_18" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_19" mesh="base_base_collision_a7_torso_column_support_19" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_20" mesh="base_base_collision_a7_torso_column_support_20" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_21" mesh="base_base_collision_a7_torso_column_support_21" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_22" mesh="base_base_collision_a7_torso_column_support_22" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_column_support_23" mesh="base_base_collision_a7_torso_column_support_23" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_head_housing_01" mesh="base_base_collision_a7_torso_head_housing_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_head_housing_02" mesh="base_base_collision_a7_torso_head_housing_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_head_housing_03" mesh="base_base_collision_a7_torso_head_housing_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_head_housing_04" mesh="base_base_collision_a7_torso_head_housing_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_base_plate" mesh="base_base_collision_a7_torso_base_plate" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_01" mesh="base_base_collision_a7_torso_caster_rear_left_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_02" mesh="base_base_collision_a7_torso_caster_rear_left_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_03" mesh="base_base_collision_a7_torso_caster_rear_left_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_04" mesh="base_base_collision_a7_torso_caster_rear_left_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_05" mesh="base_base_collision_a7_torso_caster_rear_left_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_06" mesh="base_base_collision_a7_torso_caster_rear_left_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_left_07" mesh="base_base_collision_a7_torso_caster_rear_left_07" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_01" mesh="base_base_collision_a7_torso_caster_front_left_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_02" mesh="base_base_collision_a7_torso_caster_front_left_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_03" mesh="base_base_collision_a7_torso_caster_front_left_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_04" mesh="base_base_collision_a7_torso_caster_front_left_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_05" mesh="base_base_collision_a7_torso_caster_front_left_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_06" mesh="base_base_collision_a7_torso_caster_front_left_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_left_07" mesh="base_base_collision_a7_torso_caster_front_left_07" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_01" mesh="base_base_collision_a7_torso_caster_rear_right_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_02" mesh="base_base_collision_a7_torso_caster_rear_right_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_03" mesh="base_base_collision_a7_torso_caster_rear_right_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_04" mesh="base_base_collision_a7_torso_caster_rear_right_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_05" mesh="base_base_collision_a7_torso_caster_rear_right_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_06" mesh="base_base_collision_a7_torso_caster_rear_right_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_rear_right_07" mesh="base_base_collision_a7_torso_caster_rear_right_07" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_01" mesh="base_base_collision_a7_torso_caster_front_right_01" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_02" mesh="base_base_collision_a7_torso_caster_front_right_02" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_03" mesh="base_base_collision_a7_torso_caster_front_right_03" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_04" mesh="base_base_collision_a7_torso_caster_front_right_04" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_05" mesh="base_base_collision_a7_torso_caster_front_right_05" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_06" mesh="base_base_collision_a7_torso_caster_front_right_06" />
+        <geom class="base_base_a7_torso_collision" name="base_a7_torso_caster_front_right_07" mesh="base_base_collision_a7_torso_caster_front_right_07" />
+        <body name="base_arm_left_mount" pos="0 0.147 0">
+          <inertial pos="0 0 0" mass="1e-6" diaginertia="1e-9 1e-9 1e-9" />
+          <site name="base_arm_left_mount" pos="0 0 0" />
+          <body name="arm_left_L_arm_root" pos="0 0 0">
+            <inertial pos="0 0 0" mass="1e-6" diaginertia="1e-9 1e-9 1e-9" />
+            <site name="arm_left_base_mount" pos="0 0 0" />
+            <body name="arm_left_L1_Link" pos="0 0 0">
+              <inertial pos="0.0027032 0.063353 -7.0134E-05" mass="0.33055" fullinertia="0.00042151 0.0001625 0.00035692 -1.546E-05 3.9753E-08 -1.8351E-06" />
+              <geom class="arm_left_arm_a7_visual" mesh="arm_left_L1" />
+              <geom class="arm_left_arm_a7_collision" mesh="arm_left_L1" />
+              <body name="arm_left_L2_Link" pos="0.0328 0.075 0">
+                <inertial pos="-0.031961 7.4411E-06 -0.068645" mass="0.27885" fullinertia="0.00052682 0.00044111 0.00018578 -3.1336E-09 1.3197E-06 -1.345E-08" />
+                <geom class="arm_left_arm_a7_visual" mesh="arm_left_L2" />
+                <geom class="arm_left_arm_a7_collision" mesh="arm_left_L2" />
+                <body name="arm_left_L3_Link" pos="-0.0328 0 -0.12">
+                  <inertial pos="0.0040238 -0.00052561 -0.10122" mass="0.2957" fullinertia="0.00068049 0.00063555 0.00015786 5.5029E-08 4.8841E-05 -1.3653E-07" />
+                  <geom class="arm_left_arm_a7_visual" mesh="arm_left_L3" />
+                  <geom class="arm_left_arm_a7_collision" mesh="arm_left_L3" />
+                  <body name="arm_left_L4_Link" pos="0.0095 -0.0325 -0.15">
+                    <inertial pos="-0.009595 0.031592 -0.070292" mass="0.25138" fullinertia="0.00028685 0.00034007 0.00015409 2.9939E-07 -6.4998E-06 1.1696E-06" />
+                    <geom class="arm_left_arm_a7_visual" mesh="arm_left_L4" />
+                    <geom class="arm_left_arm_a7_collision" mesh="arm_left_L4" />
+                    <body name="arm_left_L5_Link" pos="-0.0095 0.0325 -0.11">
+                      <inertial pos="-5.4767E-05 0.0077932 -0.055307" mass="0.13959" fullinertia="5.9164E-05 7.6825E-05 4.7893E-05 8.3634E-08 -9.5553E-09 -8.8072E-06" />
+                      <geom class="arm_left_arm_a7_visual" mesh="arm_left_L5" />
+                      <geom class="arm_left_arm_a7_collision" mesh="arm_left_L5" />
+                      <body name="arm_left_L6_Link" pos="0 -0.022 -0.06">
+                        <inertial pos="-0.005396 0.017491 -0.05756" mass="0.16212" fullinertia="0.00013559 9.78E-05 6.6925E-05 -3.8646E-06 3.0483E-06 1.7635E-05" />
+                        <geom class="arm_left_arm_a7_visual" mesh="arm_left_L6" />
+                        <geom class="arm_left_arm_a7_collision" mesh="arm_left_L6" />
+                        <body name="arm_left_L7_Link" pos="0.0225 0.022 -0.064">
+                          <inertial pos="-0.087101 -0.02791 -0.0326" mass="0.30217" fullinertia="0.00039168 0.00039614 0.00061061 -0.00016382 9.7979E-05 6.7457E-05" />
+                          <geom class="arm_left_arm_a7_visual" mesh="arm_left_L7" />
+                          <geom class="arm_left_arm_a7_collision" mesh="arm_left_L7" />
+                          <site name="arm_left_tool0" pos="0 0 0" />
+                          <body name="hand_left_lh_hand_base_link" pos="-0.0225000147 5.39697429e-14 -0.0685" euler="3.1416 0 -1.5708">
+                            <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_hand_base_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                            <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_hand_base_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                            <site name="hand_left_wrist_mount" pos="0 0 0" />
+                            <body name="hand_left_lh_thumb_metacarpals_base2" pos="0.010457 -0.022975 0.030794" quat="1 0 0 0">
+                              <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_thumb_metacarpals_base2_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_thumb_metacarpals_base2_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_left_lh_thumb_metacarpals" pos="0.0061649 -0.010678 -0.004891" quat="0.80983484251221 0.526478796956433 0.141069913928281 0.216995123430915">
+                                <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_thumb_metacarpals_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_thumb_metacarpals_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <body name="hand_left_lh_thumb_distal" pos="0 0.0037776 0.045368" quat="1 0 0 0">
+                                  <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_thumb_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                  <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_thumb_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                  <inertial mass="0.0142" pos="-4.4744e-07 -0.0041369 0.02301" fullinertia="2.2781763396e-06 2.4286781082e-06 5.1587318224e-07 -4.6616481069e-12 3.010221407e-11 1.3376426045e-07" />
+                                </body>
+                                <inertial mass="0.04724" pos="-1.84622133177631e-05 0.000164684333964604 0.022696504519568" fullinertia="7.2358317019e-06 4.5390480908e-06 3.7252650599e-06 -2.532551649e-09 -1.7874737118e-09 4.802304328e-07" />
+                              </body>
+                              <inertial mass="0.00258" pos="0.00162795738393474 -0.0027667197833771 -0.00184227725602705" fullinertia="9.7974575996e-08 8.9844836854e-08 5.37172594e-08 7.3138244367e-09 4.5379328624e-09 -6.9226596212e-09" />
+                            </body>
+                            <body name="hand_left_lh_index_proximal" pos="0.0024758 -0.02419 0.098779" quat="0.999657323373 0.0261770095069796 0 0">
+                              <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_index_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_index_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_left_lh_index_distal" pos="-0.0052516 -0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_index_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_index_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986616416549 5.13855642059191e-06 0.0194393600039178" fullinertia="1.68896e-07 1.91417e-07 6.51218e-08 7.23157e-12 -5.99162e-08 -1.1082e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208656556336452 2.53838713251686e-06 0.0172734941980264" fullinertia="3.53128e-07 3.62322e-07 1.13645e-07 -2.21942e-11 -5.72262e-08 2.49015e-10" />
+                            </body>
+                            <body name="hand_left_lh_middle_proximal" pos="0.00052576 -0.00634 0.1027" quat="1 0 0 0">
+                              <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_middle_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_middle_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_left_lh_middle_distal" pos="-0.0052516 -0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_middle_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_middle_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986516319194 5.10862924271716e-06 0.0194393315699782" fullinertia="1.68897e-07 1.91417e-07 6.51221e-08 7.18465e-12 -5.99163e-08 -1.10269e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208660654138235 2.56918180119303e-06 0.0172735011723351" fullinertia="3.53128e-07 3.62323e-07 1.13646e-07 -2.25449e-11 -5.7226e-08 2.48906e-10" />
+                            </body>
+                            <body name="hand_left_lh_ring_proximal" pos="0.0010258 0.011135 0.098767" quat="0.999657323373 -0.0261770095069796 0 0">
+                              <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_ring_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_ring_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_left_lh_ring_distal" pos="-0.0052516 -0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_ring_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_ring_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986648895491 5.05883528165163e-06 0.019439397215532" fullinertia="1.68895e-07 1.91416e-07 6.51217e-08 7.11364e-12 -5.99163e-08 -1.09335e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208667931345812 2.63000419462034e-06 0.0172734926448377" fullinertia="3.53129e-07 3.62324e-07 1.13647e-07 -2.32215e-11 -5.72256e-08 2.48472e-10" />
+                            </body>
+                            <body name="hand_left_lh_pinky_proximal" pos="0.0024758 0.028372 0.092741" quat="0.999048231670989 -0.0436191562856228 0 0">
+                              <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_pinky_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_pinky_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_left_lh_pinky_distal" pos="-0.0052516 -0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_left_hand_linkerhand_o6_visual" mesh="hand_left_pinky_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_left_hand_linkerhand_o6_collision" mesh="hand_left_pinky_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658987588903027 5.03087534178825e-06 0.0194394491065091" fullinertia="1.68894e-07 1.91415e-07 6.51216e-08 7.1137e-12 -5.99164e-08 -1.08691e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208673599799501 2.68062251165824e-06 0.0172734848131236" fullinertia="3.5313e-07 3.62324e-07 1.13648e-07 -2.37682e-11 -5.72252e-08 2.48138e-10" />
+                            </body>
+                            <inertial mass="0.2374" pos="-0.00157788568070457 -0.00034876725935859 0.0538452219801211" fullinertia="5.6375e-05 3.5983e-05 2.4649e-05 3.31172e-07 -4.21137e-07 -8.37956e-07" />
+                          </body>
+                          <body name="camera_left_wrist_mount" pos="-0.106361922265 -0.0154463902253 -0.0353908678896" quat="0.889094163433 0.00159418408913 0.453995267747 -0.0582865678262">
+                            <body name="camera_left_wrist_camera_link">
+                              <body name="camera_left_wrist_camera_botter_screw_frame" pos="-0.01491 -0.025 -0.0125" euler="0 0 0">
+                                <site name="camera_left_wrist_camera_botter_screw_frame" size="0.001" rgba="0 0.7 1 1" />
+                              </body>
+                              <body name="camera_left_wrist_camera_left_ir_frame" pos="0 0 0" euler="0 0 0">
+                                <site name="camera_left_wrist_camera_left_ir_frame" size="0.001" rgba="0 0.7 1 1" />
+                                <body name="camera_left_wrist_camera_left_ir_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                  <site name="camera_left_wrist_camera_left_ir_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <camera name="camera_left_wrist_depth" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+                                </body>
+                              </body>
+                              <body name="camera_left_wrist_camera_depth_frame" pos="0 0 0" euler="0 0 0">
+                                <site name="camera_left_wrist_camera_depth_frame" size="0.001" rgba="0 0.7 1 1" />
+                                <body name="camera_left_wrist_camera_right_ir_frame" pos="0 -0.05000000074505806 0" euler="0 0 0">
+                                  <site name="camera_left_wrist_camera_right_ir_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <body name="camera_left_wrist_camera_right_ir_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                    <site name="camera_left_wrist_camera_right_ir_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  </body>
+                                </body>
+                                <body name="camera_left_wrist_camera_color_frame" pos="0.0019099999917671084 -0.01400499977171421 4.999999873689376e-06" euler="0 0 0">
+                                  <site name="camera_left_wrist_camera_color_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <body name="camera_left_wrist_camera_color_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                    <site name="camera_left_wrist_camera_color_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                    <camera name="camera_left_wrist_rgb" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="base_arm_right_mount" pos="0 -0.147 0">
+          <inertial pos="0 0 0" mass="1e-6" diaginertia="1e-9 1e-9 1e-9" />
+          <site name="base_arm_right_mount" pos="0 0 0" />
+          <body name="arm_right_R_arm_root" pos="0 0 0">
+            <inertial pos="0 0 0" mass="1e-6" diaginertia="1e-9 1e-9 1e-9" />
+            <site name="arm_right_base_mount" pos="0 0 0" />
+            <body name="arm_right_R1_Link" pos="0 0 0">
+              <inertial pos="0.002708 -0.063352 -7.9383E-05" mass="0.33055" fullinertia="0.0004215 0.0001625 0.00035691 1.5467E-05 6.104E-08 2.0807E-06" />
+              <joint name="arm_right_R1_Joint" type="hinge" axis="0 -1 0" range="-1.05 2.97" damping="20" frictionloss="0.0" armature="0.01" />
+              <geom class="arm_right_arm_a7_visual" mesh="arm_right_R1" />
+              <geom class="arm_right_arm_a7_collision" mesh="arm_right_R1" />
+              <body name="arm_right_R2_Link" pos="0.0328 -0.075 0">
+                <inertial pos="-0.031959 5.0041E-06 -0.068645" mass="0.27885" fullinertia="0.00052682 0.00044111 0.00018578 6.678E-09 1.3195E-06 -1.7357E-08" />
+                <joint name="arm_right_R2_Joint" type="hinge" axis="1 0 0" range="-3.49 0.35" damping="20" frictionloss="0.0" armature="0.01" />
+                <geom class="arm_right_arm_a7_visual" mesh="arm_right_R2" />
+                <geom class="arm_right_arm_a7_collision" mesh="arm_right_R2" />
+                <body name="arm_right_R3_Link" pos="-0.0328 0 -0.12">
+                  <inertial pos="0.0040768 -0.00046081 -0.10122" mass="0.29571" fullinertia="0.00068049 0.00063555 0.00015786 5.4932E-08 4.8841E-05 -1.3613E-07" />
+                  <joint name="arm_right_R3_Joint" type="hinge" axis="0 0 -1" range="-2.79 2.79" damping="20" frictionloss="0.0" armature="0.01" />
+                  <geom class="arm_right_arm_a7_visual" mesh="arm_right_R3" />
+                  <geom class="arm_right_arm_a7_collision" mesh="arm_right_R3" />
+                  <body name="arm_right_R4_Link" pos="0.0095 0.0325 -0.15">
+                    <inertial pos="-0.0095862 -0.031592 -0.070292" mass="0.25138" fullinertia="0.00028685 0.00034007 0.00015409 -3.2093E-07 -6.4912E-06 -1.1689E-06" />
+                    <joint name="arm_right_R4_Joint" type="hinge" axis="0 -1 0" range="-0.21 2.355" damping="20" frictionloss="0.0" armature="0.01" />
+                    <geom class="arm_right_arm_a7_visual" mesh="arm_right_R4" />
+                    <geom class="arm_right_arm_a7_collision" mesh="arm_right_R4" />
+                    <body name="arm_right_R5_Link" pos="-0.0095 -0.0325 -0.11">
+                      <inertial pos="5.5132E-05 -0.0078207 -0.05531" mass="0.13958" fullinertia="5.9203E-05 7.6816E-05 4.7942E-05 8.2373E-08 1.2818E-08 8.9324E-06" />
+                      <joint name="arm_right_R5_Joint" type="hinge" axis="0 0 -1" range="-2.79 2.79" damping="20" frictionloss="0.0" armature="0.01" />
+                      <geom class="arm_right_arm_a7_visual" mesh="arm_right_R5" />
+                      <geom class="arm_right_arm_a7_collision" mesh="arm_right_R5" />
+                      <body name="arm_right_R6_Link" pos="0 0.022 -0.06">
+                        <inertial pos="-0.0053865 -0.017496 -0.057544" mass="0.16212" fullinertia="0.0001356 9.7781E-05 6.6953E-05 3.8677E-06 3.0459E-06 -1.7636E-05" />
+                        <joint name="arm_right_R6_Joint" type="hinge" axis="0 1 0" range="-1.57 1.57" damping="20" frictionloss="0.0" armature="0.01" />
+                        <geom class="arm_right_arm_a7_visual" mesh="arm_right_R6" />
+                        <geom class="arm_right_arm_a7_collision" mesh="arm_right_R6" />
+                        <body name="arm_right_R7_Link" pos="0.0225 -0.022 -0.064">
+                          <inertial pos="-0.086955 0.027834 -0.032643" mass="0.30286" fullinertia="0.00038963 0.0003878 0.00060212 0.00016057 9.5278E-05 -6.63E-05" />
+                          <joint name="arm_right_R7_Joint" type="hinge" axis="1 0 0" range="-1.57 1.57" damping="20" frictionloss="0.0" armature="0.01" />
+                          <geom class="arm_right_arm_a7_visual" mesh="arm_right_R7" />
+                          <geom class="arm_right_arm_a7_collision" mesh="arm_right_R7" />
+                          <site name="arm_right_tool0" pos="0 0 0" />
+                          <body name="hand_right_rh_hand_base_link" pos="-0.0225 0 -0.0705" euler="3.1416 0 1.5708">
+                            <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_hand_base_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                            <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_hand_base_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                            <site name="hand_right_wrist_mount" pos="0 0 0" />
+                            <body name="hand_right_rh_thumb_metacarpals_base2" pos="0.010457 0.022975 0.030794" quat="1 0 0 0">
+                              <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_thumb_metacarpals_base2_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_thumb_metacarpals_base2_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_right_rh_thumb_metacarpals" pos="0.0061649 0.010678 -0.004891" quat="0.80983484251221 -0.526478796956433 0.141069913928281 -0.216995123430915">
+                                <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_thumb_metacarpals_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_thumb_metacarpals_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <body name="hand_right_rh_thumb_distal" pos="0 -0.0037776 0.045368" quat="1 0 0 0">
+                                  <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_thumb_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                  <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_thumb_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                  <inertial mass="0.0142" pos="-4.4744E-07 0.0041369 0.02301" fullinertia="2.2781763396e-06 2.4286781082e-06 5.1587318224e-07 4.6616481069e-12 3.010221407e-11 -1.3376426045e-07" />
+                                </body>
+                                <inertial mass="0.04724" pos="-1.84622133177631E-05 -0.000164684333964604 0.022696504519568" fullinertia="7.2358317019e-06 4.5390480908e-06 3.7252650599e-06 2.532551649e-09 -1.7874737118e-09 -4.802304328e-07" />
+                              </body>
+                              <inertial mass="0.00258" pos="0.00162795738393474 0.0027667197833771 -0.00184227725602705" fullinertia="9.7974575996e-08 8.9844836854e-08 5.37172594e-08 -7.3138244367e-09 4.5379328624e-09 6.9226596212e-09" />
+                            </body>
+                            <body name="hand_right_rh_index_proximal" pos="0.0024758 0.02419 0.098779" quat="0.999657323373 -0.0261770095069796 0 0">
+                              <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_index_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_index_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_right_rh_index_distal" pos="-0.0052516 0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_index_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_index_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986616416549 -5.13855642059191E-06 0.0194393600039178" fullinertia="1.68896e-07 1.91417e-07 6.51218e-08 -7.23157e-12 -5.99162e-08 1.1082e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208656556336452 -2.53838713251686E-06 0.0172734941980264" fullinertia="3.53128e-07 3.62322e-07 1.13645e-07 2.21942e-11 -5.72262e-08 -2.49015e-10" />
+                            </body>
+                            <body name="hand_right_rh_middle_proximal" pos="0.00052576 0.00634 0.1027" quat="1 0 0 0">
+                              <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_middle_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_middle_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_right_rh_middle_distal" pos="-0.0052516 0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_middle_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_middle_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986516319194 -5.10862924271716E-06 0.0194393315699782" fullinertia="1.68897e-07 1.91417e-07 6.51221e-08 -7.18465e-12 -5.99163e-08 1.10269e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208660654138235 -2.56918180119303E-06 0.0172735011723351" fullinertia="3.53128e-07 3.62323e-07 1.13646e-07 2.25449e-11 -5.7226e-08 -2.48906e-10" />
+                            </body>
+                            <body name="hand_right_rh_ring_proximal" pos="0.0010258 -0.011135 0.098767" quat="0.999657323373 0.0261770095069796 0 0">
+                              <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_ring_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_ring_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_right_rh_ring_distal" pos="-0.0052516 0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_ring_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_ring_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658986648895491 -5.05883528165163E-06 0.019439397215532" fullinertia="1.68895e-07 1.91416e-07 6.51217e-08 -7.11364e-12 -5.99163e-08 1.09335e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208667931345812 -2.63000419462034E-06 0.0172734926448377" fullinertia="3.53129e-07 3.62324e-07 1.13647e-07 2.32215e-11 -5.72256e-08 -2.48472e-10" />
+                            </body>
+                            <body name="hand_right_rh_pinky_proximal" pos="0.0024758 -0.028372 0.092741" quat="0.999048231670989 0.0436191562856228 0 0">
+                              <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_pinky_proximal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_pinky_proximal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                              <body name="hand_right_rh_pinky_distal" pos="-0.0052516 0 0.036625" quat="1 0 0 0">
+                                <geom class="hand_right_hand_linkerhand_o6_visual" mesh="hand_right_pinky_distal_vis" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <geom class="hand_right_hand_linkerhand_o6_collision" mesh="hand_right_pinky_distal_col" solref="0.004 1" solimp="0.95 0.95 0.001 0.5 2" margin="0" gap="0" />
+                                <inertial mass="0.00632" pos="0.00658987588903027 -5.03087534178825E-06 0.0194394491065091" fullinertia="1.68894e-07 1.91415e-07 6.51216e-08 -7.1137e-12 -5.99164e-08 1.08691e-10" />
+                              </body>
+                              <inertial mass="0.01082" pos="-0.00208673599799501 -2.68062251165824E-06 0.0172734848131236" fullinertia="3.5313e-07 3.62324e-07 1.13648e-07 2.37682e-11 -5.72252e-08 -2.48138e-10" />
+                            </body>
+                            <inertial mass="0.2374" pos="-0.00157788568070457 0.00034876725935859 0.0538452219801211" fullinertia="5.6375e-05 3.5983e-05 2.4649e-05 -3.31172e-07 -4.21137e-07 8.37956e-07" />
+                          </body>
+                          <body name="camera_right_wrist_mount" pos="-0.111617677506 0.0651173222641 -0.032885872626" quat="0.889094163433 -0.00159418408913 0.453995267747 0.0582865678262">
+                            <body name="camera_right_wrist_camera_link">
+                              <body name="camera_right_wrist_camera_botter_screw_frame" pos="-0.01491 -0.025 -0.0125" euler="0 0 0">
+                                <site name="camera_right_wrist_camera_botter_screw_frame" size="0.001" rgba="0 0.7 1 1" />
+                              </body>
+                              <body name="camera_right_wrist_camera_left_ir_frame" pos="0 0 0" euler="0 0 0">
+                                <site name="camera_right_wrist_camera_left_ir_frame" size="0.001" rgba="0 0.7 1 1" />
+                                <body name="camera_right_wrist_camera_left_ir_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                  <site name="camera_right_wrist_camera_left_ir_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <camera name="camera_right_wrist_depth" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+                                </body>
+                              </body>
+                              <body name="camera_right_wrist_camera_depth_frame" pos="0 0 0" euler="0 0 0">
+                                <site name="camera_right_wrist_camera_depth_frame" size="0.001" rgba="0 0.7 1 1" />
+                                <body name="camera_right_wrist_camera_right_ir_frame" pos="0 -0.05000000074505806 0" euler="0 0 0">
+                                  <site name="camera_right_wrist_camera_right_ir_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <body name="camera_right_wrist_camera_right_ir_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                    <site name="camera_right_wrist_camera_right_ir_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  </body>
+                                </body>
+                                <body name="camera_right_wrist_camera_color_frame" pos="0.0019099999917671084 -0.01400499977171421 4.999999873689376e-06" euler="0 0 0">
+                                  <site name="camera_right_wrist_camera_color_frame" size="0.001" rgba="0 0.7 1 1" />
+                                  <body name="camera_right_wrist_camera_color_optical_frame" pos="0 0 0" euler="-1.5707963267949 0 -1.5707963267949">
+                                    <site name="camera_right_wrist_camera_color_optical_frame" size="0.001" rgba="0 0.7 1 1" />
+                                    <camera name="camera_right_wrist_rgb" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="camera_head_mount" pos="0.0725773123227 0.0476821954362 0.266651360794" quat="0.923879532511 0 0.382683432365 0">
+          <body name="camera_head_camera_link">
+            <body name="camera_head_depth_optical" pos="0 0 0" euler="-1.57079632679 0 -1.57079632679">
+              <site name="camera_head_depth_optical" pos="0 0 0" size="0.001" />
+              <camera name="camera_head_depth" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+            </body>
+            <body name="camera_head_rgb_frame" pos="0 -0.02375 0" euler="0.0010157 0 0">
+              <body name="camera_head_rgb_optical" pos="0 0 0" euler="-1.57079632679 0 -1.57079632679">
+                <site name="camera_head_rgb_optical" pos="0 0 0" size="0.001" />
+                <camera name="camera_head_rgb" pos="0 0 0.008" quat="0 1 0 0" fovy="60" />
+              </body>
+            </body>
+            <body name="camera_head_right_ir_frame" pos="0 -0.095 0" euler="0 0 0">
+              <body name="camera_head_right_ir_optical" pos="0 0 0" euler="-1.57079632679 0 -1.57079632679">
+                <site name="camera_head_right_ir_optical" pos="0 0 0" size="0.001" />
+              </body>
+            </body>
+            <site name="camera_head_base_mount" pos="0 0 0" size="0.001" />
+          </body>
+        </body>
+      </body>
+    </body>
+    <geom name="demo_floor" type="plane" size="3 3 0.05" rgba="0.18 0.20 0.24 1" />
+    <light name="demo_light" pos="1 -2 4" dir="-0.3 0.5 -1" directional="true" />
+  </worldbody>
+  <actuator>
+    <motor name="arm_right_R1_Joint_act" joint="arm_right_R1_Joint" ctrllimited="true" ctrlrange="-80 80" gear="1" />
+    <motor name="arm_right_R2_Joint_act" joint="arm_right_R2_Joint" ctrllimited="true" ctrlrange="-80 80" gear="1" />
+    <motor name="arm_right_R3_Joint_act" joint="arm_right_R3_Joint" ctrllimited="true" ctrlrange="-36 36" gear="1" />
+    <motor name="arm_right_R4_Joint_act" joint="arm_right_R4_Joint" ctrllimited="true" ctrlrange="-36 36" gear="1" />
+    <motor name="arm_right_R5_Joint_act" joint="arm_right_R5_Joint" ctrllimited="true" ctrlrange="-36 36" gear="1" />
+    <motor name="arm_right_R6_Joint_act" joint="arm_right_R6_Joint" ctrllimited="true" ctrlrange="-36 36" gear="1" />
+    <motor name="arm_right_R7_Joint_act" joint="arm_right_R7_Joint" ctrllimited="true" ctrlrange="-36 36" gear="1" />
+  </actuator>
+  <contact>
+    <exclude body1="arm_left_L1_Link" body2="arm_left_L2_Link" />
+    <exclude body1="arm_left_L2_Link" body2="arm_left_L3_Link" />
+    <exclude body1="arm_left_L3_Link" body2="arm_left_L4_Link" />
+    <exclude body1="arm_left_L4_Link" body2="arm_left_L5_Link" />
+    <exclude body1="arm_left_L5_Link" body2="arm_left_L6_Link" />
+    <exclude body1="arm_left_L6_Link" body2="arm_left_L7_Link" />
+    <exclude body1="arm_right_R1_Link" body2="arm_right_R2_Link" />
+    <exclude body1="arm_right_R2_Link" body2="arm_right_R3_Link" />
+    <exclude body1="arm_right_R3_Link" body2="arm_right_R4_Link" />
+    <exclude body1="arm_right_R4_Link" body2="arm_right_R5_Link" />
+    <exclude body1="arm_right_R5_Link" body2="arm_right_R6_Link" />
+    <exclude body1="arm_right_R6_Link" body2="arm_right_R7_Link" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_thumb_metacarpals_base2" />
+    <exclude body1="hand_left_lh_thumb_metacarpals_base2" body2="hand_left_lh_thumb_metacarpals" />
+    <exclude body1="hand_left_lh_thumb_metacarpals" body2="hand_left_lh_thumb_distal" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_index_proximal" />
+    <exclude body1="hand_left_lh_index_proximal" body2="hand_left_lh_index_distal" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_middle_proximal" />
+    <exclude body1="hand_left_lh_middle_proximal" body2="hand_left_lh_middle_distal" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_ring_proximal" />
+    <exclude body1="hand_left_lh_ring_proximal" body2="hand_left_lh_ring_distal" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_pinky_proximal" />
+    <exclude body1="hand_left_lh_pinky_proximal" body2="hand_left_lh_pinky_distal" />
+    <exclude body1="hand_left_lh_hand_base_link" body2="hand_left_lh_thumb_metacarpals" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_thumb_metacarpals_base2" />
+    <exclude body1="hand_right_rh_thumb_metacarpals_base2" body2="hand_right_rh_thumb_metacarpals" />
+    <exclude body1="hand_right_rh_thumb_metacarpals" body2="hand_right_rh_thumb_distal" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_index_proximal" />
+    <exclude body1="hand_right_rh_index_proximal" body2="hand_right_rh_index_distal" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_middle_proximal" />
+    <exclude body1="hand_right_rh_middle_proximal" body2="hand_right_rh_middle_distal" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_ring_proximal" />
+    <exclude body1="hand_right_rh_ring_proximal" body2="hand_right_rh_ring_distal" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_pinky_proximal" />
+    <exclude body1="hand_right_rh_pinky_proximal" body2="hand_right_rh_pinky_distal" />
+    <exclude body1="hand_right_rh_hand_base_link" body2="hand_right_rh_thumb_metacarpals" />
+    <exclude body1="base_base_link" body2="arm_left_L1_Link" />
+    <exclude body1="base_base_link" body2="arm_right_R1_Link" />
+    <exclude body1="arm_left_L7_Link" body2="hand_left_lh_hand_base_link" />
+    <exclude body1="arm_right_R7_Link" body2="hand_right_rh_hand_base_link" />
+  </contact>
+  <visual>
+    <global offwidth="960" offheight="720" />
+  </visual>
+</mujoco>

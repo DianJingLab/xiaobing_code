@@ -1,0 +1,111 @@
+Preferences:
+  PromptSaveOnExit: false
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: a7_sim_world
+    Background Color: 48; 48; 48
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Floor Grid
+      Enabled: true
+      Cell Size: 0.2
+      Plane Cell Count: 15
+    - Class: rviz_default_plugins/RobotModel
+      Name: A7 with O6
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /a7_sim/robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/Image
+      Name: Head RGB
+      Enabled: true
+      Topic:
+        Value: /a7_sim/head/color/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Image
+      Name: Left wrist RGB
+      Enabled: true
+      Topic:
+        Value: /a7_sim/left_wrist/color/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Image
+      Name: Right wrist RGB
+      Enabled: true
+      Topic:
+        Value: /a7_sim/right_wrist/color/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Image
+      Name: Head Depth
+      Enabled: false
+      Topic:
+        Value: /a7_sim/head/depth/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Image
+      Name: Left wrist Depth
+      Enabled: false
+      Topic:
+        Value: /a7_sim/left_wrist/depth/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Image
+      Name: Right wrist Depth
+      Enabled: false
+      Topic:
+        Value: /a7_sim/right_wrist/depth/image_raw
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+      Normalize Range: true
+    - Class: rviz_default_plugins/Marker
+      Name: Reach Goal
+      Enabled: true
+      Topic:
+        Value: /a7_sim/reach_goal
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 5
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.8
+      Pitch: 0.2
+      Yaw: 0.4
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.78
+Window Geometry:
+  Width: 1280
+  Height: 900

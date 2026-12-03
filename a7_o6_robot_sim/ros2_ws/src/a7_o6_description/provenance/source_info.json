@@ -1,0 +1,495 @@
+{
+  "source_commit": "e6bcf44ff0203534e14500cb836f57e9f9492292",
+  "source_urdf_sha256": "b80b8e543d4fbac0d77f6464a564af3e311ea6cb3945a0f5cccaa1875068deb0",
+  "source_mjcf_sha256": "b52959b5704fc4ba6793a61f29414bb5c6bede143b94bd726ca279952ecd093f",
+  "camera_scene_sha256": "1c412b557872941f415ff376245ecb9700932c3f1d68c8d0d06111519c5b92c3",
+  "output_urdf_sha256": "172251d33cc3befe77c33a9918c5584a91ffc127249b14ea1c587104955cbe1d",
+  "meshes": {
+    "a77597904393e3e0.stl": {
+      "sha256": "a77597904393e3e02ddfa842baf0259c68039a3a0847b28cd4649eb43840de38",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/base_link.STL"
+    },
+    "2435aa021d0b776b.stl": {
+      "sha256": "2435aa021d0b776b4fe8dddff6b3d8e3ac775940d297119b7282cfbad27127e8",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_01.stl"
+    },
+    "1a1bf2ddf48e02dc.stl": {
+      "sha256": "1a1bf2ddf48e02dc67f002414327d51bfaf2f1fa598939e0a97a125f884ce565",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_02.stl"
+    },
+    "a48afdbd0e84d8d8.stl": {
+      "sha256": "a48afdbd0e84d8d8b0e074fd5ff5ccde8e8e0ea75c4b2a1709ba322fb38c82b0",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_03.stl"
+    },
+    "43146c01aa731d6a.stl": {
+      "sha256": "43146c01aa731d6a19247cacebdaa334e6ecb5267f8d79bee73a73a2228b87f4",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_04.stl"
+    },
+    "3122e80e9864c731.stl": {
+      "sha256": "3122e80e9864c7317121fbd9ed5c03651299b2010f280e91e6fb6830ad190cd8",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_05.stl"
+    },
+    "10f3038ffe290b5d.stl": {
+      "sha256": "10f3038ffe290b5d2429ff1cef8f2bd17a3c2f8483814c7791a5d1c342701bbb",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_upper_body_06.stl"
+    },
+    "d448e25169dd1f84.stl": {
+      "sha256": "d448e25169dd1f845d8b1151cf369bcee0bfa6de68818dab9e3ff7c53d5e2d90",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_02.stl"
+    },
+    "f32a3d36ff60a55d.stl": {
+      "sha256": "f32a3d36ff60a55db01833ef7bfac70b7731768316a2b210bac1bd93dd3f3432",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_03.stl"
+    },
+    "2035da3ef175dbc1.stl": {
+      "sha256": "2035da3ef175dbc194ce7315a9322fa2925f7c6a859dca0f306dfb7a3fa4c55d",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_04.stl"
+    },
+    "927a7fde8fed7672.stl": {
+      "sha256": "927a7fde8fed76729de11f3fd7feea27f36a54da484111ecec38ddb9274bbcb8",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_05.stl"
+    },
+    "b086bc8027a7a49a.stl": {
+      "sha256": "b086bc8027a7a49a558224f7dc23a22f06f4a4c35577f2a8da51f42063863d3a",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_06.stl"
+    },
+    "6b1dc9c1f3bb7ce5.stl": {
+      "sha256": "6b1dc9c1f3bb7ce58264e7110e4553bf15dd316fcd07162028cdeb4bab187413",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_07.stl"
+    },
+    "02fdb1d3fd2f8f34.stl": {
+      "sha256": "02fdb1d3fd2f8f34856cee8d1b275b9c514f23937a9843e1671ecae0af1f00fe",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_08.stl"
+    },
+    "ffd2df0dc40abdfc.stl": {
+      "sha256": "ffd2df0dc40abdfca392396e3a0b98f84e8a2d3738a78002bb9a49c170afe063",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_09.stl"
+    },
+    "4e934e1c4fc7577b.stl": {
+      "sha256": "4e934e1c4fc7577b100cb97b797021d51e652880fadf91a05c56ffcef11a5521",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_10.stl"
+    },
+    "b508495458467902.stl": {
+      "sha256": "b5084954584679026f2209685e6ff83f635cd76cae0504de9a4a0b3d9792e96a",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_11.stl"
+    },
+    "4f5da6b1ff22d5fa.stl": {
+      "sha256": "4f5da6b1ff22d5fa9f2d8b6c289a831a3c6196a7577ce116a7b96cfa60b338b2",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_12.stl"
+    },
+    "07bcebbf240d6be6.stl": {
+      "sha256": "07bcebbf240d6be6ec9daf39f03e527c0aeb2077fad88484c49d865b16c109e6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_13.stl"
+    },
+    "f34bf67d592da294.stl": {
+      "sha256": "f34bf67d592da2941eb07617e5a9ce19dbcbd4e158ae92f3d8897baea67c7d6e",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_14.stl"
+    },
+    "e3dc4605d92ef380.stl": {
+      "sha256": "e3dc4605d92ef380d5ba15c2a577857cb1193271af0886e302b6f906935052f6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_15.stl"
+    },
+    "c4bb88e01b713fb0.stl": {
+      "sha256": "c4bb88e01b713fb069c10346ede00a4080e2b06a3c336ecd1f53ea1583280fe4",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_16.stl"
+    },
+    "b4cb97574dcfa69d.stl": {
+      "sha256": "b4cb97574dcfa69d650ba2f0186b495bc0fbd1cc6da2d0201f9eb4a675d16f51",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_17.stl"
+    },
+    "ed67c4578efd3b71.stl": {
+      "sha256": "ed67c4578efd3b718734e9513c2188bad65b7f2ff75f35c854c753d1b5065533",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_18.stl"
+    },
+    "975af40432291e5b.stl": {
+      "sha256": "975af40432291e5bdd9d88daf61166f7badb3a411ca1e76bc36c6648e0dc501e",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_19.stl"
+    },
+    "d2a27d427fd3c383.stl": {
+      "sha256": "d2a27d427fd3c3832c87172b1caabc9857150f4bc8754103f762f3c85176fe88",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_20.stl"
+    },
+    "1b00554456707b9d.stl": {
+      "sha256": "1b00554456707b9d28aaa24dc87b88ab691edde268ed32cd1b9fb4ea30e48662",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_21.stl"
+    },
+    "301cb079eb845922.stl": {
+      "sha256": "301cb079eb84592250da5f6c0013cf5e2313899847d97ed90d38c975564ea6b6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_22.stl"
+    },
+    "6838dab40394182f.stl": {
+      "sha256": "6838dab40394182fd9e1adf2565686185a5408f2a0f670153b686ae587bbf369",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_column_support_23.stl"
+    },
+    "fe3efad7e387165b.stl": {
+      "sha256": "fe3efad7e387165b0ec2d2cafc1fbf66914cc265e4fea8661f246e47f31c8b09",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_head_housing_01.stl"
+    },
+    "2875bd29bf77d463.stl": {
+      "sha256": "2875bd29bf77d4638522224c8086c98d7d321bb6e29fb192dd71ea24c1801cbb",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_head_housing_02.stl"
+    },
+    "549402ce9da45d14.stl": {
+      "sha256": "549402ce9da45d14399165cd817364fc98f4e38b04c768719448706469837a67",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_head_housing_03.stl"
+    },
+    "87c95d75b7600e3a.stl": {
+      "sha256": "87c95d75b7600e3a8196026b09298d24a3cb22b0f0dfc3528c5a30b4f195f4e2",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_head_housing_04.stl"
+    },
+    "8861f9a464b6cc3b.stl": {
+      "sha256": "8861f9a464b6cc3b063c02b585b82edfd4f03c9f3e160fb6155851a22ffa3427",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_base_plate.stl"
+    },
+    "992c1844a9b00266.stl": {
+      "sha256": "992c1844a9b00266d7d6ef3246a0efd35475c0508bfb578c8d5c8e943128f9f2",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_01.stl"
+    },
+    "684a8c6421b0c3cf.stl": {
+      "sha256": "684a8c6421b0c3cf4fbbfbe83572bd22cea47c35ada61ddf4c61e111a3fe5c39",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_02.stl"
+    },
+    "7498346e87d0f43b.stl": {
+      "sha256": "7498346e87d0f43b48659a05d0fdad0a0562dd5e4addfcb94a464a954335449e",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_03.stl"
+    },
+    "4393471267e2a679.stl": {
+      "sha256": "4393471267e2a6791c0492aa504e695f10e4a0f95b79c271239fed8f1a100ef6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_04.stl"
+    },
+    "6d2587430e70e7e3.stl": {
+      "sha256": "6d2587430e70e7e3809ee298489416ea12fe8a31cedcd9cd93a8bc091249e050",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_05.stl"
+    },
+    "23b1ca17a26d8ae4.stl": {
+      "sha256": "23b1ca17a26d8ae4e7cd372c6747fb4cc5d8a64ab3bea25697610917000b9068",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_06.stl"
+    },
+    "0cad3252821ff849.stl": {
+      "sha256": "0cad3252821ff849b1005fdde31f5d98411cb9683880a0e6b60daddd819f434f",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_left_07.stl"
+    },
+    "7511b7fcab171b0a.stl": {
+      "sha256": "7511b7fcab171b0a5c850ef4b69303e355fe2954176c49b071f4c4b3004733b6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_01.stl"
+    },
+    "9e44813088e0bb24.stl": {
+      "sha256": "9e44813088e0bb24a5f02d36a88a1840364778d97ddb0c44a84be7d598aed37e",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_02.stl"
+    },
+    "585c8d72a2f9d675.stl": {
+      "sha256": "585c8d72a2f9d675d0f895c7aca4ae823ab6602c1369854274949bad84bc03b6",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_03.stl"
+    },
+    "2ea4f131dfeed4db.stl": {
+      "sha256": "2ea4f131dfeed4db0794b2dfda7cf1ddf2be324f341fe90eaa78d597ade54cff",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_04.stl"
+    },
+    "9f2cc8ff938f43c2.stl": {
+      "sha256": "9f2cc8ff938f43c22f6c672b2d370f141ffb024a6099dcf725b3dfbce46c6b8d",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_05.stl"
+    },
+    "22c5927d5eef80eb.stl": {
+      "sha256": "22c5927d5eef80ebdbabcabcb259e6bd1c300d2d53c0fab408eb75c5adb0a2c7",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_06.stl"
+    },
+    "e592f81fd26de573.stl": {
+      "sha256": "e592f81fd26de5734dcdd9a3e9dae11167c0f40b2318f67ebb99b22c24698951",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_left_07.stl"
+    },
+    "ea9d4b6fd7dd6af6.stl": {
+      "sha256": "ea9d4b6fd7dd6af6155faafea6b433713ae5f805adb93abafa736f39121fdd8b",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_01.stl"
+    },
+    "fb6d6bccd241b7cf.stl": {
+      "sha256": "fb6d6bccd241b7cfb8dbe15e0858feb2f8e0d6b0cb56c2abac988cf720aeddb7",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_02.stl"
+    },
+    "ba9b219b76bef6ba.stl": {
+      "sha256": "ba9b219b76bef6baa86561d8b545ae6e74e341429de14a551b91b8acfa7d5d41",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_03.stl"
+    },
+    "df8dbc07522baa40.stl": {
+      "sha256": "df8dbc07522baa40b128af4291c063f8aa91a500a2b8376be3286947e9d66982",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_04.stl"
+    },
+    "cb45e46575f82a43.stl": {
+      "sha256": "cb45e46575f82a437ab114dd517251214b8fb8f2f9263415d99f964f42a23212",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_05.stl"
+    },
+    "6ad05b8eecf4b42d.stl": {
+      "sha256": "6ad05b8eecf4b42d3dd9b5be03c118725d5c9a8aad7f7475445ff60eb1637c44",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_06.stl"
+    },
+    "00b75f71174b30fc.stl": {
+      "sha256": "00b75f71174b30fcd6da26d8f1833d7d63c13940cc400cc3d2ab8d8d9d0ff316",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_rear_right_07.stl"
+    },
+    "fe9ab48df478fa1e.stl": {
+      "sha256": "fe9ab48df478fa1e66fa2466779fb04e8749cd99983ad1e65567f724601e6652",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_01.stl"
+    },
+    "48d27a8dbe935274.stl": {
+      "sha256": "48d27a8dbe93527451170d105ba46c36f66d4a3982555dd402fcf6cf7c208a04",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_02.stl"
+    },
+    "9e35aa6d1803436c.stl": {
+      "sha256": "9e35aa6d1803436cbd5ece5db8bfbfb2c7ded789772235b88e152ac7ddd5cefd",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_03.stl"
+    },
+    "88ee9897c0f28a32.stl": {
+      "sha256": "88ee9897c0f28a32224e3a432bf9a4238ab08173968b0a0a77a64c5c508d7811",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_04.stl"
+    },
+    "04f1e635c0b63a80.stl": {
+      "sha256": "04f1e635c0b63a806f31128d800d65369ac1c9d2aeb8e26dbbbf7450d1d61fe7",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_05.stl"
+    },
+    "5841999389b02811.stl": {
+      "sha256": "5841999389b028119cc31324a117c86b5ffd3a156b65ceeb85c4bd2b485589f9",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_06.stl"
+    },
+    "f7b04522ba01794c.stl": {
+      "sha256": "f7b04522ba01794c03392dd8fea0d6484218f8ab53ccfbb668c8e0bd32fda79e",
+      "source": "../../components/bases/a7_torso/variants/default/meshes/collision/a7_torso_caster_front_right_07.stl"
+    },
+    "19806b364360e293.stl": {
+      "sha256": "19806b364360e2937e6d840e897b8b56c11cf4b480f148dbab1f958e4d80f257",
+      "source": "../../components/arms/a7/variants/left/meshes/L1_Link.STL"
+    },
+    "0cb642272350bcd7.stl": {
+      "sha256": "0cb642272350bcd7b3888eabbd9a1933f307b1e323c5fd5d457cd39cfe7bddee",
+      "source": "../../components/arms/a7/variants/left/meshes/L2_Link.STL"
+    },
+    "12bbfd8dd8cc14ee.stl": {
+      "sha256": "12bbfd8dd8cc14ee5792e4a2807bd459a90002968c498e3e550836d222447b68",
+      "source": "../../components/arms/a7/variants/left/meshes/L3_Link.STL"
+    },
+    "9ebcf30fd6caad3a.stl": {
+      "sha256": "9ebcf30fd6caad3a889163474bcd80f467623644a7dabb16ef70127df4fea4f2",
+      "source": "../../components/arms/a7/variants/left/meshes/L4_Link.STL"
+    },
+    "f34d95d9f26900c5.stl": {
+      "sha256": "f34d95d9f26900c51d5bfc5d88ea73a514c9e0de04f42a467a712055f240613f",
+      "source": "../../components/arms/a7/variants/left/meshes/L5_Link.STL"
+    },
+    "e0bbf1f51546fcfb.stl": {
+      "sha256": "e0bbf1f51546fcfb3af46fa59a6998d4bd8a8d5001452387c5bd0103eac74cdc",
+      "source": "../../components/arms/a7/variants/left/meshes/L6_Link.STL"
+    },
+    "7f329c5dde11ff79.stl": {
+      "sha256": "7f329c5dde11ff799b5445dd7e2b1074f6bb4964bb495228edc42b5e08ae831e",
+      "source": "../../components/arms/a7/variants/left/meshes/L7_Link.STL"
+    },
+    "fa5f22c73739bf40.stl": {
+      "sha256": "fa5f22c73739bf40912afa1940595b923f952fcf4ca9b1f989977413ffe06d8a",
+      "source": "../../components/arms/a7/variants/right/meshes/R1_Link.STL"
+    },
+    "0e5444f1a4d66274.stl": {
+      "sha256": "0e5444f1a4d66274b1d42f8813e4b2123775b19415c8be0e07245d0b066367d6",
+      "source": "../../components/arms/a7/variants/right/meshes/R2_Link.STL"
+    },
+    "aff7662327d237a1.stl": {
+      "sha256": "aff7662327d237a1a20afb58f238ef5580fb1ba3e7a4b30ad121ca8712dd388e",
+      "source": "../../components/arms/a7/variants/right/meshes/R3_Link.STL"
+    },
+    "b6047110483bf763.stl": {
+      "sha256": "b6047110483bf763538ae2877c676ec833f926d56ad7fed99cc760e6a13c6c3a",
+      "source": "../../components/arms/a7/variants/right/meshes/R4_Link.STL"
+    },
+    "cfe573473d6bc441.stl": {
+      "sha256": "cfe573473d6bc441bcd2acf78412afa7de172c1d38a9f9eb00e1544cd5b94e54",
+      "source": "../../components/arms/a7/variants/right/meshes/R5_Link.STL"
+    },
+    "9a216157c37401ca.stl": {
+      "sha256": "9a216157c37401cad0597f2de3232ad81d045aeb09cda025e47afb79de766939",
+      "source": "../../components/arms/a7/variants/right/meshes/R6_Link.STL"
+    },
+    "cd28c14525fbd58f.stl": {
+      "sha256": "cd28c14525fbd58ff2c550cb5b84f28861e5bf451b40ea175163a61a915634c6",
+      "source": "../../components/arms/a7/variants/right/meshes/R7_Link.STL"
+    },
+    "4d8e0fefa1fe35d1.glb": {
+      "sha256": "4d8e0fefa1fe35d1c036f3189a8127c6015a7107f3239c873af62cfe23c07a85",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_hand_base_link_vis.glb"
+    },
+    "88f95d9bc1aa9690.obj": {
+      "sha256": "88f95d9bc1aa9690f6bfe4a1d00dd0ab307545aea37f569fae91413fd47deb95",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_hand_base_link_col.obj"
+    },
+    "125e3b02bc266a3e.glb": {
+      "sha256": "125e3b02bc266a3e85681a8f24e8f26f53011df2626b63ed708ac4d6ebe27488",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_thumb_metacarpals_base2_vis.glb"
+    },
+    "3ad2077d62c4216b.obj": {
+      "sha256": "3ad2077d62c4216b8447eb46e895811cabf6c4ce6bb156f450e43422269b5322",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_thumb_metacarpals_base2_col.obj"
+    },
+    "fa031401f23b4d0d.glb": {
+      "sha256": "fa031401f23b4d0dd6bfc5e4a2a83328c8a83f602e29abefa8d54c5266b657ea",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_thumb_metacarpals_vis.glb"
+    },
+    "e3310195ac506d3f.obj": {
+      "sha256": "e3310195ac506d3f8d43a25b1535004f0301b2b37fbf005f8a385e47fa283163",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_thumb_metacarpals_col.obj"
+    },
+    "e02f6bc9defd645d.glb": {
+      "sha256": "e02f6bc9defd645d1fc3098a92dfcb17df37aa296e59abdcab6f52db408bd0c7",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_thumb_distal_vis.glb"
+    },
+    "d7cdebf41a107446.obj": {
+      "sha256": "d7cdebf41a1074465a80a0700fc17f224dbb2e5ccc42af3f309f2d0d5303173a",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_thumb_distal_col.obj"
+    },
+    "12e7159635a03cc0.glb": {
+      "sha256": "12e7159635a03cc01beca984544b1d2dbda2b607f5a3ea7abdf48214690b6f57",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_pinky_proximal_vis.glb"
+    },
+    "a36d25be2513ba81.obj": {
+      "sha256": "a36d25be2513ba81e9ce13ca155f5fdaa6b5d1d99941b1ab66fd70befee37503",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_index_proximal_col.obj"
+    },
+    "4c9a324fa0c6d6e5.glb": {
+      "sha256": "4c9a324fa0c6d6e5c4a5093e61899b7da07f4aadbe6743b1ba6c1060608feaba",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/lh_pinky_distal_vis.glb"
+    },
+    "350dd8a432b04296.obj": {
+      "sha256": "350dd8a432b04296743a751fb3b8955d30c63536c16ad08538189fa49963acba",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_index_distal_col.obj"
+    },
+    "ed07c40c7fb1af17.obj": {
+      "sha256": "ed07c40c7fb1af17aa9e3183e8a1e663373e228aa9322c13d72793a6072a2254",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_middle_proximal_col.obj"
+    },
+    "514d9fa4124ffe71.obj": {
+      "sha256": "514d9fa4124ffe7121c1a9849c38f54c1831ab9d3c6317ee7823479ea16c80ed",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_middle_distal_col.obj"
+    },
+    "fa096fc099cd6835.obj": {
+      "sha256": "fa096fc099cd68350ffb370447078f194f3f70c7d0a0dc30ad4725beff25d5ef",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_ring_proximal_col.obj"
+    },
+    "e93ec73f4d9a9b29.obj": {
+      "sha256": "e93ec73f4d9a9b29ef854b5e9829f4fe7892def703769b6d7178f64b492a7424",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_ring_distal_col.obj"
+    },
+    "9ea4869809981c6c.obj": {
+      "sha256": "9ea4869809981c6c445154cd25dfc515a0e708718f6d9ac703e0994b73878613",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_pinky_proximal_col.obj"
+    },
+    "74e68c052cbd35b2.obj": {
+      "sha256": "74e68c052cbd35b248217ceee6bab9800c5758133d7f5b27e99ceabfba99f663",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/lh_pinky_distal_col.obj"
+    },
+    "fc65466cd5824756.glb": {
+      "sha256": "fc65466cd58247561f6dfdcee0e0e956264f723861dc1a6a773bd6f2d2000a20",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_hand_base_link_vis.glb"
+    },
+    "8fa12e4df9812fac.obj": {
+      "sha256": "8fa12e4df9812facda08688f490cc3b5b2f1bc61d98c952863887c1ba82f9391",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_hand_base_link_col.obj"
+    },
+    "a801733855cc0528.glb": {
+      "sha256": "a801733855cc0528e0640c60a79f7a069499aca23111dff78a7b4a1a05e64707",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_thumb_metacarpals_base2_vis.glb"
+    },
+    "a1bf0bca4e3f346d.obj": {
+      "sha256": "a1bf0bca4e3f346dacfc33a52f08907ae970e512be3ac9e484effe83d81db3ea",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_thumb_metacarpals_base2_col.obj"
+    },
+    "c3124987c9321711.glb": {
+      "sha256": "c3124987c9321711c9f18758dda363a7cb1698a84da62e8dbe84b620ad361cce",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_thumb_metacarpals_vis.glb"
+    },
+    "4599b0641fafd2e6.obj": {
+      "sha256": "4599b0641fafd2e60720317ee7b76fae0c13bfb1ba028daebacb449489e8e3ca",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_thumb_metacarpals_col.obj"
+    },
+    "7d050d973a80c100.glb": {
+      "sha256": "7d050d973a80c100ae0348166fde360f916878e33c5bf479cd6013d7d747bb3d",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_thumb_distal_vis.glb"
+    },
+    "ab4596610317477b.obj": {
+      "sha256": "ab4596610317477b388a6dc87ef74e6c1c56f9162ed41e3f8c0141fd68a5ab71",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_thumb_distal_col.obj"
+    },
+    "017f0fc83b53b4fe.glb": {
+      "sha256": "017f0fc83b53b4feaad815ee91739236857ace6c796145be629043962b0594dc",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_pinky_proximal_vis.glb"
+    },
+    "04ca7beb9f362959.obj": {
+      "sha256": "04ca7beb9f362959912b2277369f5b7c425ca7154d4d91c9a554ba755321b646",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_index_proximal_col.obj"
+    },
+    "7b14078a59a09b0d.glb": {
+      "sha256": "7b14078a59a09b0d548263884d7f758b56eb248ac0265e39bc926e6df049056b",
+      "source": "../../components/hands/linkerhand_o6/meshes/visual/rh_pinky_distal_vis.glb"
+    },
+    "e9adc67731936b5b.obj": {
+      "sha256": "e9adc67731936b5b9aa3037923b986f57c73f03b3daf053ee9274d4a5624732d",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_index_distal_col.obj"
+    },
+    "276390b3f0e8884a.obj": {
+      "sha256": "276390b3f0e8884ab1ddb95337d45bd1fff8bf8ad70813edd8b3b0a536346170",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_middle_proximal_col.obj"
+    },
+    "d2236460a23133e1.obj": {
+      "sha256": "d2236460a23133e1a87a94d9397629ec70a072e32399244a44531e8d23be7f1d",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_middle_distal_col.obj"
+    },
+    "2830cad9c173b508.obj": {
+      "sha256": "2830cad9c173b5088f8548a6bb33ee26f2d0d6dc0402241736a3c92270c90454",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_ring_proximal_col.obj"
+    },
+    "d9509c5e4b2b6b72.obj": {
+      "sha256": "d9509c5e4b2b6b7290978e1ce0d801102f6ad067c170654c7989a75b9034bc4d",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_ring_distal_col.obj"
+    },
+    "03dca4ef5618d2fa.obj": {
+      "sha256": "03dca4ef5618d2fafd44e31240e6ad4f9326ebfbf6bc68c78a46f0452356f071",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_pinky_proximal_col.obj"
+    },
+    "9e7bddf879ff6968.obj": {
+      "sha256": "9e7bddf879ff6968e189d52979b5788c7ab7f93c2fa1d7a4abcf5d53f80cae1f",
+      "source": "../../components/hands/linkerhand_o6/meshes/collision/rh_pinky_distal_col.obj"
+    }
+  },
+  "camera_frames": [
+    "camera_left_wrist_mount",
+    "camera_left_wrist_camera_link",
+    "camera_left_wrist_camera_botter_screw_frame",
+    "camera_left_wrist_camera_left_ir_frame",
+    "camera_left_wrist_camera_left_ir_optical_frame",
+    "camera_left_wrist_camera_depth_frame",
+    "camera_left_wrist_camera_right_ir_frame",
+    "camera_left_wrist_camera_right_ir_optical_frame",
+    "camera_left_wrist_camera_color_frame",
+    "camera_left_wrist_camera_color_optical_frame",
+    "camera_right_wrist_mount",
+    "camera_right_wrist_camera_link",
+    "camera_right_wrist_camera_botter_screw_frame",
+    "camera_right_wrist_camera_left_ir_frame",
+    "camera_right_wrist_camera_left_ir_optical_frame",
+    "camera_right_wrist_camera_depth_frame",
+    "camera_right_wrist_camera_right_ir_frame",
+    "camera_right_wrist_camera_right_ir_optical_frame",
+    "camera_right_wrist_camera_color_frame",
+    "camera_right_wrist_camera_color_optical_frame",
+    "camera_head_mount",
+    "camera_head_camera_link",
+    "camera_head_depth_optical",
+    "camera_head_rgb_frame",
+    "camera_head_rgb_optical",
+    "camera_head_right_ir_frame",
+    "camera_head_right_ir_optical"
+  ],
+  "simulation_image_frames": {
+    "camera_left_wrist_depth": "camera_left_wrist_depth_image_frame",
+    "camera_left_wrist_rgb": "camera_left_wrist_rgb_image_frame",
+    "camera_right_wrist_depth": "camera_right_wrist_depth_image_frame",
+    "camera_right_wrist_rgb": "camera_right_wrist_rgb_image_frame",
+    "camera_head_depth": "camera_head_depth_image_frame",
+    "camera_head_rgb": "camera_head_rgb_image_frame"
+  },
+  "changes": "Retain every vendor joint, mimic relation, inertial, visual and collision; vendor meshes locally; add fixed camera frames matching corrected eye/wrist CAD mounts. Camera shells/mass are already in assembly meshes/inertials, so not added again."
+}

@@ -1,0 +1,76 @@
+{
+  "source_stl": "/home/fan/文档/ChatGPT/sii/DN110_U031_近似模型/细节版/DN110_U031_detail_mm.stl",
+  "source_sha256": "3818b6803c170427c3b5b45125c038c731a2503bd05cdab6037f1122d6d1240b",
+  "stl_scale": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "triangles": 514304,
+  "visual_mesh": "DN110_U031_detail_visual_m.obj",
+  "visual_sha256": "6c13eb6e8023d9520e8ee52e1d27e88e164bd4d07dc055adbae24603b64ef12b",
+  "visual_conversion": "All STL triangles re-encoded as metre-unit OBJ, no decimation; avoids MuJoCo STL decoder's 200000-face limit.",
+  "bounds_m": [
+    [
+      -0.06,
+      -0.06,
+      -0.0505
+    ],
+    [
+      0.06,
+      0.06,
+      0.0505
+    ]
+  ],
+  "stl_volume_m3": 0.00017991500218481272,
+  "assumed_mass_kg": 0.25,
+  "center_of_mass_m": [
+    3.31973781937406e-06,
+    -5.2797633011800844e-05,
+    3.4444087921948635e-06
+  ],
+  "inertia_kg_m2": [
+    [
+      0.0006236743717949141,
+      -4.139573165254201e-08,
+      -3.4487882438465506e-08
+    ],
+    [
+      -4.1395731652546194e-08,
+      0.0006225848797704662,
+      -7.065370991942555e-08
+    ],
+    [
+      -3.4487882438464924e-08,
+      -7.065370991942252e-08,
+      0.0007765751099307467
+    ]
+  ],
+  "table_top_z_m": 0.75,
+  "pipe_initial_position_m": [
+    0.49,
+    0.24,
+    0.8015
+  ],
+  "pipe_orientation": "upright, local Z points up",
+  "collision_sectors": 32,
+  "collision_axial_bands": [
+    -0.0505,
+    -0.0342,
+    -0.0041,
+    0.0041,
+    0.0342,
+    0.0505
+  ],
+  "collision_geoms": 160,
+  "collision_approximation": "Convex sectors of five annular profile bands. Bore retained; text, fine ribs and collar grooves omitted from contact geometry.",
+  "robot_source_commit": "e6bcf44ff0203534e14500cb836f57e9f9492292",
+  "robot_independent_joints": 26,
+  "robot_mimic_joints": 10,
+  "cameras": [
+    "head Gemini 335L",
+    "left wrist Gemini 2",
+    "right wrist Gemini 2"
+  ],
+  "assumptions": "Specified pipe mass, friction, hand joint damping/armature, 0.8 Nm hand torque bounds and 10 ms mimic constraint response are tunable simulation assumptions, not hardware measurements."
+}

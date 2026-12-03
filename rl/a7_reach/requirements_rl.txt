@@ -1,0 +1,3 @@
+# Tested using the existing MuJoCo, NumPy and PyTorch environment.
+gymnasium==1.4.0
+stable-baselines3==2.9.2

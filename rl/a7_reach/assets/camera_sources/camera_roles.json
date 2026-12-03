@@ -1,0 +1,28 @@
+{
+  "roles": {
+    "head": "CP2C5630002S",
+    "left_wrist": "AY69663001W",
+    "right_wrist": "AY6966300CG"
+  },
+  "confirmed_by": "user_message",
+  "confirmed_at": "2026-11-28T15:49:52.592314+08:00",
+  "cameras": [
+    {
+      "serial": "CP2C5630002S",
+      "name": "Orbbec Gemini 335L"
+    },
+    {
+      "serial": "AY69663001W",
+      "name": "Orbbec Gemini 2"
+    },
+    {
+      "serial": "AY6966300CG",
+      "name": "Orbbec Gemini 2"
+    }
+  ],
+  "model_image_mapping": {
+    "observation.images.camera1": "CP2C5630002S",
+    "observation.images.camera2": "AY6966300CG"
+  },
+  "scope": "Physical camera roles confirmed by user. Model camera1=head RGB, camera2=right wrist RGB. No robot motion or policy execution."
+}

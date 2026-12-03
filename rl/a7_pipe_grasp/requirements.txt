@@ -1,0 +1,6 @@
+mujoco==3.17.0
+numpy>=2.0,<3
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+torch>=2.0
+Pillow>=10

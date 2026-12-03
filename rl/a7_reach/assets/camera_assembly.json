@@ -1,0 +1,176 @@
+{
+  "pose_status": "Aligned to the existing CAD camera housings on wrist connectors and in the eye recess; nominal optical alignment, not measured calibration.",
+  "optics_status": "Vendor nominal optical frames; 60-degree vertical FOV is a configurable rendering approximation.",
+  "geometry_mode": "embedded_source_geometry",
+  "additional_mass_kg": 0.0,
+  "cameras": {
+    "head": {
+      "model": "Gemini 335L",
+      "serial": "CP2C5630002S",
+      "parent": "base_base_link",
+      "xyz_m": [
+        0.07257731232268153,
+        0.04768219543620944,
+        0.266651360793715
+      ],
+      "rpy_deg": [
+        0.0,
+        45.0,
+        0.0
+      ],
+      "fovy_deg": 60,
+      "note": "Use the existing CAD camera casing at the eye position.",
+      "quat_wxyz": [
+        0.9238795325112867,
+        0.0,
+        0.3826834323650897,
+        0.0
+      ],
+      "embedded_geometry": {
+        "anchor_file": "camera_anchors/head.stl",
+        "anchor_sha256": "4d93c8592ebca16d07335b2b2b80507d2838a72a94d3e9c5fb5d7ba179b0c346",
+        "parent_mesh": "base_torso_base_link",
+        "parent_mesh_file": "meshes/a77597904393e3e0.stl",
+        "parent_mesh_sha256": "a77597904393e3e02ddfa842baf0259c68039a3a0847b28cd4649eb43840de38",
+        "camera_center_in_parent_m": [
+          0.06668320018798111,
+          0.0001821964979171753,
+          0.2725391509011387
+        ],
+        "source_camera_extents_m": [
+          0.02743819897318328,
+          0.12585234642028809,
+          0.029540976368198663
+        ],
+        "vendor_shell_extents_m": [
+          0.02917787292972207,
+          0.12402227614074945,
+          0.029031166806817055
+        ],
+        "bbox_size_mismatch_m": 0.0018300702795386314,
+        "registration": "Dominant planar camera-case axes and bounding center; case is already embedded in the source mesh."
+      },
+      "camera_body": "camera_head_camera_link",
+      "rgb_optical_body": "camera_head_rgb_optical",
+      "depth_optical_body": "camera_head_depth_optical",
+      "rgb_camera": "camera_head_rgb",
+      "depth_camera": "camera_head_depth",
+      "render_forward_offset_m": 0.008
+    },
+    "left_wrist": {
+      "model": "Gemini 2",
+      "serial": "AY69663001W",
+      "parent": "arm_left_L7_Link",
+      "xyz_m": [
+        -0.1063619222653791,
+        -0.015446390225276408,
+        -0.03539086788957399
+      ],
+      "rpy_deg": [
+        -4.870880972826591,
+        53.84995329265726,
+        -9.97648854438205
+      ],
+      "fovy_deg": 60,
+      "note": "Use the existing camera casing already seated on the wrist connector; no additional bracket.",
+      "quat_wxyz": [
+        0.8890941634333985,
+        0.00159418408913253,
+        0.453995267747137,
+        -0.05828656782622076
+      ],
+      "embedded_geometry": {
+        "anchor_file": "camera_anchors/left_wrist.stl",
+        "anchor_sha256": "6a0fc57017e6ab03738ac7656ecb361a0c7f1edb0d0cb54d66c320c26e0f1e74",
+        "parent_mesh": "arm_left_L7",
+        "parent_mesh_file": "meshes/7f329c5dde11ff79.stl",
+        "parent_mesh_sha256": "7f329c5dde11ff799b5445dd7e2b1074f6bb4964bb495228edc42b5e08ae831e",
+        "camera_center_in_parent_m": [
+          -0.1146892355527673,
+          -0.03927930347210317,
+          -0.026217041205879137
+        ],
+        "source_camera_extents_m": [
+          0.030001249726570867,
+          0.0900004736927684,
+          0.025002852785721646
+        ],
+        "vendor_shell_extents_m": [
+          0.03000000212341547,
+          0.08942684158682823,
+          0.025024696439686522
+        ],
+        "bbox_size_mismatch_m": 0.0005736321059401639,
+        "registration": "Dominant planar camera-case axes and bounding center; case is already embedded in the source mesh."
+      },
+      "camera_body": "camera_left_wrist_camera_link",
+      "rgb_optical_body": "camera_left_wrist_camera_color_optical_frame",
+      "depth_optical_body": "camera_left_wrist_camera_left_ir_optical_frame",
+      "rgb_camera": "camera_left_wrist_rgb",
+      "depth_camera": "camera_left_wrist_depth",
+      "render_forward_offset_m": 0.008
+    },
+    "right_wrist": {
+      "model": "Gemini 2",
+      "serial": "AY6966300CG",
+      "parent": "arm_right_R7_Link",
+      "xyz_m": [
+        -0.11161767750589968,
+        0.06511732226406387,
+        -0.03288587262604281
+      ],
+      "rpy_deg": [
+        4.870880972826591,
+        53.84995329265726,
+        9.97648854438205
+      ],
+      "fovy_deg": 60,
+      "note": "Use the existing camera casing already seated on the wrist connector; no additional bracket.",
+      "quat_wxyz": [
+        0.8890941634333985,
+        -0.00159418408913253,
+        0.453995267747137,
+        0.05828656782622076
+      ],
+      "embedded_geometry": {
+        "anchor_file": "camera_anchors/right_wrist.stl",
+        "anchor_sha256": "fd7012c4b830fb0cdef1ab2ee0c30b28bba092c6139339bc6538b5770b5caa19",
+        "parent_mesh": "arm_right_R7",
+        "parent_mesh_file": "meshes/cd28c14525fbd58f.stl",
+        "parent_mesh_sha256": "cd28c14525fbd58ff2c550cb5b84f28861e5bf451b40ea175163a61a915634c6",
+        "camera_center_in_parent_m": [
+          -0.1146892355527673,
+          0.03927930347210317,
+          -0.026217041205879137
+        ],
+        "source_camera_extents_m": [
+          0.030001249726570867,
+          0.0900004736927684,
+          0.025002852785721646
+        ],
+        "vendor_shell_extents_m": [
+          0.03000000212341547,
+          0.08942684158682823,
+          0.025024696439686522
+        ],
+        "bbox_size_mismatch_m": 0.0005736321059401639,
+        "registration": "Dominant planar camera-case axes and bounding center; case is already embedded in the source mesh."
+      },
+      "camera_body": "camera_right_wrist_camera_link",
+      "rgb_optical_body": "camera_right_wrist_camera_color_optical_frame",
+      "depth_optical_body": "camera_right_wrist_camera_left_ir_optical_frame",
+      "rgb_camera": "camera_right_wrist_rgb",
+      "depth_camera": "camera_right_wrist_depth",
+      "render_forward_offset_m": 0.008
+    }
+  },
+  "sources_sha256": {
+    "camera_roles.json": "4f52738df28a453e6a4b6633b523f2df67c7dd1f897f580ee999c57ca0d63787",
+    "gemini2.urdf.xacro": "54ec03466c6964ff894867beda2586db3a23502bcfc8b74df477044cf6ac6dc5",
+    "gemini2_base.STL": "574379850b84e67e7e2b5def236e35270e4f5d3f1bcf029589969fd9ba468fdd",
+    "gemini335l.stl": "84b0fc3eae79b57dd8572157129bb98303b82e18c6dd2929c59ccc41dcddf604",
+    "gemini335l_collision.stl": "db1c57ea19f327e06c4760965e6400bbaec49237a0ff6bbfe69e51cc754244ac",
+    "head_component.mjcf": "b7abc0a614c0142da349a2c72ecc0c1673a445347e54d99052b42f32fb339b51",
+    "head_provenance.json": "dd80d3b10d90877e33f8ffe4eb36da1735a4946c37af2ae11d1fc2887f7ddc04"
+  }
+}
