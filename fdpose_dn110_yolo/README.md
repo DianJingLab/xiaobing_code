@@ -50,3 +50,27 @@ Spark 原部署的 848×480 @ 60 FPS 入口是 `.venv/bin/python detect_848x480_
 ## Git 说明
 
 源码、配置、类别表和米制 PLY 可纳入版本管理。本机的 `.engine`、`.onnx`、检查点、上游源码、私有运行库、日志和缓存默认忽略；Git 克隆不会带上这些文件。发布前请确认管件资产和模型的共享权限；FoundationPose 平台补丁附带上游许可证。
+
+## 3. 八类管件可视化切换测试
+
+在**已能运行联动识别的 Spark 桌面**执行。先停止占用 Gemini 的旧识别进程：
+
+```bash
+bash scripts/test_pipe_selector.sh
+```
+
+默认读取同级 `../8-model-ply/`，首次选中 `dn110mm-U031`。目录不在同级时可指定绝对路径：
+
+```bash
+PIPE_MODEL_DIR=/path/to/8-model-ply bash scripts/test_pipe_selector.sh
+```
+
+在实时预览上方的 **管件类别** 下拉框选择一个类别。程序保留相机取流和已加载的推理权重，只切换 YOLO 类别、替换 FoundationPose 网格并清除旧跟踪状态，等所选管件入镜后重新注册。黄色框是 YOLO 当前检测帧的 2D 框（注册时和跟踪周期复核时出现），3D 包围框和坐标轴是 FoundationPose 的位姿。选不到目标时不会用其他类代替。按 Q 或 Esc 退出。原 `run_330s.sh` 不加 `--pipe-model-dir` 时仍按原单类配置启动。
+
+这八个 PLY 保留 SolidWorks 原始坐标轴，加载时从毫米缩放为米。类别表以引擎实际顺序为准，其中 `3 = dn75*50mm-U004` 对应 `dn75x50mm-U004.PLY`。切换模式不假设所有模型都有同一个管轴，不发布 ROS 位姿，也不控制机器人。每次切换的目标、路径和类别写入 `artifacts/gemini-*/poses/target_switches.jsonl`，各次位姿和摘要分别保存到 `poses/<序号>-<管件名>/`。
+
+无需相机或 GPU 的回归测试（需 NumPy、OpenCV、trimesh；Tk 交互测试需桌面、Tk 和 Pillow）：
+
+```bash
+python3 -m unittest discover -s tests -v
+```

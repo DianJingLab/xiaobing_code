@@ -1,4 +1,4 @@
-"""YOLO11 TensorRT detection restricted to the configured DN110 U031 class."""
+"""YOLO11 TensorRT detection restricted to one selected pipe class."""
 from pathlib import Path
 import sys
 import time
@@ -13,15 +13,19 @@ class PipeYoloDetector:
         sys.path.append(str(root / ".runtime/pipe-tensorrt"))
         from .pipe_trt_session import TensorRTSession
         self.session = TensorRTSession(weights)
-        self.class_id = class_id
+        self.weights = weights
         self.names = self.session.names
-        if class_id != 4 or self.names[class_id] != "dn110mm-U031":
-            raise ValueError("This project requires class 4 = dn110mm-U031")
+        self.select_class(class_id)
+
+    def select_class(self, class_id):
+        if not 0 <= class_id < len(self.names):
+            raise ValueError(f"Invalid pipe class ID: {class_id}")
+        self.class_id = class_id
         self.reference_box = None
         self.last_ms = None
         self.last_candidates = []
         print(json.dumps({"event":"target_detector", "backend":"TensorRT-FP16",
-                          "weights":str(weights), "class_id":class_id,
+                          "weights":str(self.weights), "class_id":class_id,
                           "class_name":self.names[class_id]}),flush=True)
 
     def set_reference_box(self, box):
