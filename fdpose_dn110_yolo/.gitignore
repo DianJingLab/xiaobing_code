@@ -1,0 +1,24 @@
+# Generated and machine-local runtime files
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.runtime/
+/artifacts/
+/build/
+/install/
+/log/
+Log/
+/yolo_standalone/outputs/
+*.log
+
+# External upstream source, local checkpoints and platform-specific model binaries
+/third_party/
+/weights/*
+!/weights/pipe_yolo/
+/weights/pipe_yolo/*
+!/weights/pipe_yolo/classes.txt
+*.engine
+*.onnx
+*.pt
+*.pth

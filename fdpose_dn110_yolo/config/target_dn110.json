@@ -1,0 +1,9 @@
+{
+  "class_id": 4,
+  "class_name": "dn110mm-U031",
+  "backend": "TensorRT-FP16",
+  "source": "/home/zentek/robot_stack/apps/yolo11_spark_deploy/models/best_fp16.engine",
+  "weights": "weights/pipe_yolo/models/best_fp16.engine",
+  "engine_sha256": "689d8d21c8ba06c3ec084a934ecbabe7e28318ba549cb5ecf029619b8e640f96",
+  "selection": "Initialize one highest-confidence class-4 detection; during tracking associate by the current projected model box. Reject other classes."
+}
